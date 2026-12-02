@@ -88,7 +88,6 @@
     "PostToolBatch": []
   },
   "enabledPlugins": {
-    "typescript-lsp@claude-plugins-official": true,
     "ponytail@ponytail": false,
     "modern-web-guidance@claude-plugins-official": false,
     "figma@synced": false,
