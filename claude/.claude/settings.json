@@ -91,7 +91,8 @@
     "ponytail@ponytail": false,
     "modern-web-guidance@claude-plugins-official": false,
     "figma@synced": false,
-    "open-code-review@open-code-review": false
+    "open-code-review@open-code-review": false,
+    "typescript-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "ponytail": {
