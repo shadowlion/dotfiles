@@ -133,7 +133,7 @@
     "Go": {
       "tab_size": 4,
       "hard_tabs": false,
-      "preferred_line_length": 100,
+      "preferred_line_length": 120,
       "soft_wrap": "bounded",
     },
     "HTML": {
